@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Souza Café - Catálogo de Máquinas</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>☕ Souza Café</h1>
+                <p>Máquinas de Café para Locação</p>
+            </div>
+            <nav class="nav">
+                <a href="#catalogo">Catálogo</a>
+                <a href="#contato">Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h2>Encontre a Máquina Perfeita para seu Negócio</h2>
+            <p>Locação de máquinas de café com qualidade e suporte completo</p>
+        </div>
+    </section>
+
+    <section id="catalogo" class="catalog">
+        <div class="container">
+            <div class="filters">
+                <h3>Filtrar por:</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todas</button>
+                    <button class="filter-btn" data-filter="available">Disponíveis</button>
+                    <button class="filter-btn" data-filter="soluble">Solúveis</button>
+                    <button class="filter-btn" data-filter="beans">Grãos</button>
+                    <button class="filter-btn" data-filter="pix">PIX/QR Code</button>
+                </div>
+            </div>
+
+            <div class="machines-grid" id="machinesGrid">
+                <!-- Máquinas serão carregadas aqui pelo JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="machineModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body" id="modalBody">
+                <!-- Conteúdo detalhado da máquina -->
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Souza Café</h4>
+                    <p>Especialistas em locação de máquinas de café</p>
+                </div>
+                <div class="footer-section" id="contato">
+                    <h4>Contato</h4>
+                    <p>📱 (11) 96261-0355</p>
+                    <p>📧 contato@souzacafe.com.br</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chatWidget">
+        <div class="chat-header" id="chatHeader">
+            <div class="chat-title">
+                <span>☕ Assistente Souza Café</span>
+                <span class="chat-status">Online</span>
+            </div>
+            <button class="chat-toggle" id="chatToggle">−</button>
+        </div>
+        <div class="chat-body" id="chatBody">
+            <div class="chat-messages" id="chatMessages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        Olá! Sou o assistente virtual da Souza Café. Posso ajudar você a encontrar a máquina perfeita para seu negócio. Que tipo de estabelecimento você tem?
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input-container">
+                <input type="text" id="chatInput" placeholder="Digite sua mensagem..." disabled>
+                <button id="sendButton" disabled>Enviar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
